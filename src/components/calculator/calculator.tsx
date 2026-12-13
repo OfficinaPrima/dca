@@ -188,7 +188,7 @@ export function Calculator() {
             Single Calculator
           </h1>
           <p className="text-lg text-slate-500 max-w-lg">
-            One position at a time — type it in, or look up a live crypto price to get started.
+            One position at a time — type it in, or look up a live crypto or stock price to get started.
           </p>
         </div>
 

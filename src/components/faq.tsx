@@ -8,7 +8,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What's the difference between the Single Calculator and Upload Portfolio?",
-    a: "The Single Calculator works one position at a time — type in your shares and average cost, or look up a live crypto price. Upload Portfolio reads your Charles Schwab CSV export and builds an average-down calculator card for every holding automatically.",
+    a: "The Single Calculator works one position at a time — type in your shares and average cost, or look up a live crypto or stock price. Upload Portfolio reads your Charles Schwab CSV export and builds an average-down calculator card for every holding automatically.",
   },
   {
     q: "What can the Single Calculator work out?",
@@ -16,7 +16,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Does it pull live prices?",
-    a: "For crypto, yes — search a coin and it fills in the live price from CoinGecko, free and in your browser. For stocks, prices come from your uploaded Schwab file for now; live stock prices are on the roadmap.",
+    a: "Yes, both. For crypto, search a coin and it fills in the live price from CoinGecko. For stocks, search a ticker for a live quote from Finnhub (may be delayed), or hit “Refresh prices” on an uploaded portfolio to update every holding at once. All free, all in your browser.",
   },
   {
     q: "How does the portfolio upload work?",
